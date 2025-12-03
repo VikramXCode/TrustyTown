@@ -1,0 +1,13 @@
+Uniqueness of Trusty Town (vs. typical service apps)
+
+1. Local referral network: Providers can recommend each other, pin trusted partners, and share commissions with built-in caps. This keeps work inside a trusted circle instead of depending only on platform matching.
+
+2. Fine-grained rescheduling: Both users and providers can propose new time slots with conflict checks, referral handoffs, and real-time notifications so bookings are saved instead of cancelled outright.
+
+3. Multi-layer admin control: A primary admin can create sub-admins, set referral policies, ban abusive accounts, and monitor metrics from a single dashboard, giving better governance for growing teams.
+
+4. Unified accounts with smart switching: A single email can hold both user and provider identities, with safe switching once both roles exist. This helps micro-entrepreneurs book help when needed and offer services when free.
+
+5. Real-time ops visibility: Sockets keep providers and users updated on booking changes, ensuring status badges, notifications, and busy-window warnings stay accurate without constant page refreshes.
+
+6. Provider-first tooling: The provider dashboard tracks earnings, referrals, availability, and work details in one place, making it easier for small shops to manage their operations without extra software.

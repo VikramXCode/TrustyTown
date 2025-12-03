@@ -1,73 +1,137 @@
-# Welcome to your Lovable project
+# 🚀 Trusty Town
 
-## Project info
+A modern service provider platform connecting users with local service professionals.
 
-**URL**: https://lovable.dev/projects/73cacbaf-c966-44e1-844c-83aac2fe421f
+## 📁 Project Structure
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/73cacbaf-c966-44e1-844c-83aac2fe421f) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+trusty-town/
+├── frontend/          # React + TypeScript + Vite
+│   ├── src/
+│   ├── public/
+│   └── package.json
+├── backend/           # Node.js + Express + MongoDB
+│   ├── server/
+│   ├── .env
+│   └── package.json
+└── package.json       # Root package for running both
 ```
 
-**Edit a file directly in GitHub**
+## 🚀 Quick Start
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### Prerequisites
+- Node.js (v18 or higher)
+- MongoDB (running on localhost:27017)
+- npm or yarn
 
-**Use GitHub Codespaces**
+### Installation
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+1. **Clone the repository**
+```bash
+git clone https://github.com/VikramXCode/trusty-town-app.git
+cd trusty-town-app
+```
 
-## What technologies are used for this project?
+2. **Install dependencies for both frontend and backend**
+```bash
+npm run install:all
+```
 
-This project is built with:
+3. **Configure environment variables**
 
-- Vite
+Backend (.env in `backend/` folder):
+```env
+MONGODB_URI=mongodb://localhost:27017/trusty-town
+PORT=5000
+NODE_ENV=development
+JWT_SECRET=your-super-secret-jwt-key
+CLIENT_URL=http://localhost:5173
+```
+
+Frontend (.env.local in `frontend/` folder):
+```env
+VITE_API_URL=http://localhost:5000/api
+```
+
+4. **Start MongoDB**
+```bash
+# Windows
+net start MongoDB
+
+# Or manually
+mongod
+```
+
+5. **Run the application**
+```bash
+# Run both frontend and backend
+npm run dev
+
+# Or run separately
+npm run dev:frontend  # Frontend only
+npm run dev:backend   # Backend only
+```
+
+## 📡 Access Points
+
+- **Frontend:** http://localhost:5173
+- **Backend API:** http://localhost:5000/api
+- **API Health:** http://localhost:5000/api/health
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React 18
 - TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- Vite
+- TailwindCSS
+- shadcn/ui
+- React Router
+- React Query
+- Axios
 
-## How can I deploy this project?
+### Backend
+- Node.js
+- Express.js
+- MongoDB with Mongoose
+- JWT Authentication
+- bcrypt for password hashing
 
-Simply open [Lovable](https://lovable.dev/projects/73cacbaf-c966-44e1-844c-83aac2fe421f) and click on Share -> Publish.
+## 📚 Documentation
 
-## Can I connect a custom domain to my Lovable project?
+- [Frontend Documentation](./frontend/README.md)
+- [Backend API Documentation](./backend/README.md)
 
-Yes, you can!
+## 🔧 Available Scripts
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+```bash
+npm run install:all    # Install all dependencies
+npm run dev            # Run both frontend and backend
+npm run dev:frontend   # Run frontend only
+npm run dev:backend    # Run backend only
+npm run build          # Build frontend for production
+npm run start:backend  # Start backend in production mode
+```
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## 🌟 Features
+
+- 🔐 User authentication (JWT)
+- 👥 User roles (User, Provider, Admin)
+- 🔍 Service provider search and filtering
+- 📅 Booking management
+- ⭐ Rating and review system
+- 🔔 Notifications
+- 📱 Responsive design
+- 🎨 Modern UI with shadcn/ui
+
+## 📝 License
+
+MIT
+
+## 👤 Author
+
+VikramXCode
+
+---
+
+Made with ❤️ for connecting service providers with customers
